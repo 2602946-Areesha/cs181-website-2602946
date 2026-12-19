@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Bruno",
+    "category": "Dogs",
+    "breed": "Labrador Mix",
+    "age": "2 years",
+    "gender": "Male",
+    "image": "images/pet-bruno.jpg",
+    "description": "Bruno is a friendly, energetic boy who loves fetch and long walks."
+  },
+  {
+    "id": 2,
+    "name": "Luna",
+    "category": "Cats",
+    "breed": "Persian",
+    "age": "1 year",
+    "gender": "Female",
+    "image": "images/pet-luna.jpg",
+    "description": "Luna is a calm lap cat who enjoys sunny windows and gentle brushing."
+  },
+  {
+    "id": 3,
+    "name": "Coco",
+    "category": "Rabbits",
+    "breed": "Holland Lop",
+    "age": "8 months",
+    "gender": "Female",
+    "image": "images/pet-coco.jpg",
+    "description": "Coco is a curious bunny who loves fresh carrots and hopping around."
+  },
+  {
+    "id": 4,
+    "name": "Rocky",
+    "category": "Dogs",
+    "breed": "German Shepherd",
+    "age": "3 years",
+    "gender": "Male",
+    "image": "images/pet-rocky.jpg",
+    "description": "Rocky is loyal and smart, and he is already trained to sit and stay."
+  },
+  {
+    "id": 5,
+    "name": "Mango",
+    "category": "Birds",
+    "breed": "Cockatiel",
+    "age": "1 year",
+    "gender": "Male",
+    "image": "images/pet-mango.jpg",
+    "description": "Mango whistles cheerful tunes and loves to sit on your shoulder."
+  },
+  {
+    "id": 6,
+    "name": "Misty",
+    "category": "Cats",
+    "breed": "Siamese Mix",
+    "age": "4 years",
+    "gender": "Female",
+    "image": "images/pet-misty.jpg",
+    "description": "Misty is a talkative, affectionate cat who gets along well with children."
+  },
+  {
+    "id": 7,
+    "name": "Peanut",
+    "category": "Rabbits",
+    "breed": "Mini Rex",
+    "age": "1 year",
+    "gender": "Male",
+    "image": "images/pet-peanut.jpg",
+    "description": "Peanut has super soft fur and is happiest when he is cuddled."
+  },
+  {
+    "id": 8,
+    "name": "Daisy",
+    "category": "Dogs",
+    "breed": "Golden Retriever",
+    "age": "6 months",
+    "gender": "Female",
+    "image": "images/pet-daisy.jpg",
+    "description": "Daisy is a playful puppy who is learning her first tricks."
+  }
+]
