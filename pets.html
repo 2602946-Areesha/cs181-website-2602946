@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pets Available for Adoption | PawHaven</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">PawHaven</a>
+      <button id="menu-btn" class="menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">Menu</button>
+      <nav id="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="active" href="pets.html">Pets</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-btn" class="theme-btn" type="button" aria-label="Switch dark mode">Dark mode</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-intro">
+      <h1>Pets available for adoption</h1>
+      <p class="intro-lead">Search by name or breed, or pick a category to see only the pets you like.</p>
+
+      <div class="filter-bar">
+        <label for="search-box">Search pets</label>
+        <input type="search" id="search-box" name="search" placeholder="Try Bruno or Persian">
+        <div id="category-buttons" class="category-buttons" aria-label="Pet categories">
+          <button type="button" class="filter-btn active" data-category="All">All</button>
+          <button type="button" class="filter-btn" data-category="Dogs">Dogs</button>
+          <button type="button" class="filter-btn" data-category="Cats">Cats</button>
+          <button type="button" class="filter-btn" data-category="Rabbits">Rabbits</button>
+          <button type="button" class="filter-btn" data-category="Birds">Birds</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pet-list">
+      <h2>Our pets</h2>
+      <p id="pet-count" class="section-intro" role="status"></p>
+      <div id="pet-grid" class="card-grid"></div>
+      <p id="pet-message" class="message" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> PawHaven Pet Adoption &amp; Care Center. Student project by Areesha Shahbaz.</p>
+    <button id="top-btn" class="top-btn" type="button">Back to top</button>
+  </footer>
+</body>
+</html>
