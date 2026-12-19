@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us and Pet Care Guides | PawHaven</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">PawHaven</a>
+      <button id="menu-btn" class="menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">Menu</button>
+      <nav id="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="about.html">About</a></li>
+          <li><a href="pets.html">Pets</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-btn" class="theme-btn" type="button" aria-label="Switch dark mode">Dark mode</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-intro">
+      <h1>About PawHaven</h1>
+      <p class="intro-lead">PawHaven started as a small rescue shelter run by animal lovers. Today we care for dozens of pets at a time and match each one with a safe, loving family.</p>
+      <p><a href="#care">Jump to the pet care guides</a></p>
+      <img src="images/about-pets.jpg" alt="A golden retriever, a German shepherd, two cats, a white rabbit and two birds resting together on grass">
+    </section>
+
+    <section class="section section-alt" id="mission">
+      <h2>Our mission</h2>
+      <p>We believe every pet deserves a home. We rescue, treat and train animals, and we support new owners for the whole life of the pet.</p>
+      <ul class="features">
+        <li>Rescue and rehabilitate abandoned animals.</li>
+        <li>Match each pet with the right family.</li>
+        <li>Teach responsible pet ownership.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="process">
+      <h2>Adoption fees and what is included</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Adoption fees at PawHaven</caption>
+          <thead>
+            <tr>
+              <th scope="col">Pet type</th>
+              <th scope="col">Fee (PKR)</th>
+              <th scope="col">Included</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Dogs</td><td>5,000</td><td>Vaccines, deworming, collar</td></tr>
+            <tr><td>Cats</td><td>3,000</td><td>Vaccines, deworming, carrier box</td></tr>
+            <tr><td>Rabbits</td><td>1,500</td><td>Health check, starter food pack</td></tr>
+            <tr><td>Birds</td><td>2,000</td><td>Health check, small cage</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="care">
+      <h2>Pet care guides</h2>
+      <div class="care-grid">
+        <article class="card care-card">
+          <h3>Dogs</h3>
+          <ul>
+            <li>Walk at least 30 minutes every day.</li>
+            <li>Feed twice a day and keep fresh water ready.</li>
+            <li>Visit the vet once a year for vaccines.</li>
+          </ul>
+        </article>
+        <article class="card care-card">
+          <h3>Cats</h3>
+          <ul>
+            <li>Keep a clean litter tray at all times.</li>
+            <li>Give a scratching post and toys.</li>
+            <li>Brush long-haired cats every few days.</li>
+          </ul>
+        </article>
+        <article class="card care-card">
+          <h3>Rabbits</h3>
+          <ul>
+            <li>Give unlimited hay and fresh vegetables.</li>
+            <li>Let them run outside the cage daily.</li>
+            <li>Keep them away from heat and damp.</li>
+          </ul>
+        </article>
+        <article class="card care-card">
+          <h3>Birds</h3>
+          <ul>
+            <li>Use a roomy cage with perches.</li>
+            <li>Offer seeds, fruit and clean water.</li>
+            <li>Talk and play with them every day.</li>
+          </ul>
+        </article>
+      </div>
+      <p>Want to learn more? Read the pet health tips on the <a href="https://www.avma.org/" target="_blank" rel="noopener noreferrer">American Veterinary Medical Association website</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> PawHaven Pet Adoption &amp; Care Center. Student project by Areesha Shahbaz.</p>
+    <button id="top-btn" class="top-btn" type="button">Back to top</button>
+  </footer>
+</body>
+</html>
