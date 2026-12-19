@@ -42,3 +42,16 @@ if (themeBtn) {
   });
 }
 
+// ---------- BOM: current year and back to top (Week 13) ----------
+const yearSpan = document.getElementById("year");
+if (yearSpan) {
+  yearSpan.textContent = new Date().getFullYear();
+}
+
+const topBtn = document.getElementById("top-btn");
+if (topBtn) {
+  topBtn.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+}
+
