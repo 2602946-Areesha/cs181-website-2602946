@@ -503,3 +503,35 @@ textarea:focus {
   color: var(--muted);
 }
 
+/* Tablet: 600px and up */
+@media (min-width: 600px) {
+  h1 {
+    font-size: 2.3rem;
+  }
+
+  .card-grid,
+  .care-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .menu-btn {
+    display: none;
+  }
+
+  #main-nav {
+    display: block;
+    width: auto;
+    order: 0;
+  }
+
+  .nav-list {
+    flex-direction: row;
+  }
+
+  .site-footer {
+    flex-direction: row;
+    justify-content: space-between;
+    max-width: none;
+  }
+}
+
