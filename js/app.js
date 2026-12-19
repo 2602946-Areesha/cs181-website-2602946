@@ -13,3 +13,32 @@ if (menuBtn && mainNav) {
   });
 }
 
+// ---------- Dark mode with localStorage (Week 13) ----------
+const themeBtn = document.getElementById("theme-btn");
+
+const applyTheme = (theme) => {
+  const isDark = theme === "dark";
+  document.body.classList.toggle("dark", isDark);
+  if (themeBtn) {
+    themeBtn.textContent = isDark ? "Light mode" : "Dark mode";
+  }
+};
+
+try {
+  applyTheme(localStorage.getItem("pawhaven-theme"));
+} catch (error) {
+  applyTheme("light");
+}
+
+if (themeBtn) {
+  themeBtn.addEventListener("click", () => {
+    const newTheme = document.body.classList.contains("dark") ? "light" : "dark";
+    applyTheme(newTheme);
+    try {
+      localStorage.setItem("pawhaven-theme", newTheme);
+    } catch (error) {
+      console.warn("Could not save theme choice.", error);
+    }
+  });
+}
+
