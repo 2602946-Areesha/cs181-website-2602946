@@ -55,3 +55,50 @@ if (topBtn) {
   });
 }
 
+// ---------- Pets: fetch JSON and build cards (Week 12/13) ----------
+let allPets = [];
+
+const createPetCard = (pet) => {
+  const card = document.createElement("article");
+  card.className = "card pet-card";
+
+  const img = document.createElement("img");
+  img.src = pet.image;
+  img.alt = `Photo of ${pet.name}, a ${pet.breed} (${pet.age})`;
+  img.loading = "lazy";
+
+  const body = document.createElement("div");
+  body.className = "card-body";
+
+  const title = document.createElement("h3");
+  title.textContent = pet.name;
+
+  const tag = document.createElement("p");
+  tag.className = "pet-tag";
+  tag.textContent = pet.category;
+
+  const meta = document.createElement("p");
+  meta.className = "pet-meta";
+  meta.textContent = `${pet.breed} | ${pet.age} | ${pet.gender}`;
+
+  const desc = document.createElement("p");
+  desc.textContent = pet.description;
+
+  body.append(title, tag, meta, desc);
+  card.append(img, body);
+  return card;
+};
+
+const renderPets = (pets, grid) => {
+  grid.replaceChildren();
+  pets.forEach((pet) => grid.append(createPetCard(pet)));
+};
+
+const loadPets = async () => {
+  const response = await fetch("data/items.json");
+  if (!response.ok) {
+    throw new Error(`Could not load pets (status ${response.status})`);
+  }
+  return response.json();
+};
+
