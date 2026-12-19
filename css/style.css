@@ -535,3 +535,26 @@ textarea:focus {
   }
 }
 
+/* Desktop: 900px and up */
+@media (min-width: 900px) {
+  h1 {
+    font-size: 2.8rem;
+  }
+
+  .hero {
+    grid-template-columns: 1fr 1fr;
+    padding: 3rem 1rem;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .care-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .contact-layout {
+    grid-template-columns: 2fr 1fr;
+  }
+}
