@@ -37,6 +37,10 @@ Mobile view of the Pets page (360px wide):
 ![Mobile view of the Pets page](images/screenshot-mobile.jpg)
 W3C validator result for the home page (no errors):
 ![W3C validator result](images/screenshot-validator.jpg)
+
+## Testing
+Tested in Google Chrome and Microsoft Edge, with DevTools device mode at 360px wide, and on a phone using the live link.
+
 ## Credits
 - Home page picture (images/hero.svg): original SVG drawing made for this project.
 - Pet photos (images/pet-*.jpg) and About page photo (images/about-pets.jpg): found through web image search. The original photographers and pages were not recorded. Used for a student project only.
