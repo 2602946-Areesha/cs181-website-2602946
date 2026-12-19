@@ -30,6 +30,13 @@ It shows pets available for adoption with search and category filters, pet care 
 - Dark mode saved with localStorage (Week 13)
 - Current year in the footer and a Back to top button (Week 13)
 
+## Screenshots
+Desktop view of the Pets page:
+![Desktop view of the Pets page](images/screenshot-desktop.jpg)
+Mobile view of the Pets page (360px wide):
+![Mobile view of the Pets page](images/screenshot-mobile.jpg)
+W3C validator result for the home page (no errors):
+![W3C validator result](images/screenshot-validator.jpg)
 ## Credits
 - Home page picture (images/hero.svg): original SVG drawing made for this project.
 - Pet photos (images/pet-*.jpg) and About page photo (images/about-pets.jpg): found through web image search. The original photographers and pages were not recorded. Used for a student project only.
