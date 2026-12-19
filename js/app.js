@@ -146,3 +146,32 @@ const setupPetsPage = () => {
   });
 };
 
+const initPets = async () => {
+  const petGrid = document.getElementById("pet-grid");
+  const featuredGrid = document.getElementById("featured-grid");
+  if (!petGrid && !featuredGrid) {
+    return;
+  }
+
+  try {
+    allPets = await loadPets();
+
+    if (petGrid) {
+      setupPetsPage();
+      updatePetList();
+    }
+
+    if (featuredGrid) {
+      renderPets(allPets.slice(0, 3), featuredGrid);
+    }
+  } catch (error) {
+    console.error(error);
+    const messageBox = document.getElementById("pet-message") || document.getElementById("featured-message");
+    if (messageBox) {
+      messageBox.textContent = "Sorry, we could not load the pets right now. Please try again later.";
+    }
+  }
+};
+
+initPets();
+
