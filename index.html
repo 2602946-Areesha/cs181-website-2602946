@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PawHaven | Pet Adoption &amp; Care Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">PawHaven</a>
+      <button id="menu-btn" class="menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">Menu</button>
+      <nav id="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="pets.html">Pets</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-btn" class="theme-btn" type="button" aria-label="Switch dark mode">Dark mode</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Find a friend for life</h1>
+        <p>PawHaven is a pet adoption and care center. We rescue dogs, cats, rabbits and birds, and we help them find loving homes.</p>
+        <a class="btn" href="pets.html">Meet our pets</a>
+        <a class="btn btn-outline" href="#how-it-works">How adoption works</a>
+      </div>
+      <img src="images/hero.svg" alt="Illustration of paw prints on a warm peach background">
+    </section>
+
+    <section class="section" id="featured">
+      <h2>Pets waiting for you</h2>
+      <p class="section-intro">A few of our friends who are ready to go home today.</p>
+      <div id="featured-grid" class="card-grid"></div>
+      <p id="featured-message" class="message" role="status"></p>
+    </section>
+
+    <section class="section section-alt" id="how-it-works">
+      <h2>How adoption works</h2>
+      <ol class="steps">
+        <li>Browse the pets and pick one you like.</li>
+        <li>Send us an adoption inquiry from the contact page.</li>
+        <li>Visit the center and meet your pet.</li>
+        <li>Sign the adoption form and take your new friend home.</li>
+      </ol>
+    </section>
+
+    <section class="section">
+      <h2>Why choose PawHaven?</h2>
+      <ul class="features">
+        <li>Every pet is vaccinated and health checked.</li>
+        <li>Free first vet visit for every adopted pet.</li>
+        <li>Training and care advice after adoption.</li>
+        <li>A 30-day support call from our team.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> PawHaven Pet Adoption &amp; Care Center. Student project by Areesha Shahbaz.</p>
+    <button id="top-btn" class="top-btn" type="button">Back to top</button>
+  </footer>
+</body>
+</html>
