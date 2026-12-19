@@ -175,3 +175,61 @@ const initPets = async () => {
 
 initPets();
 
+// ---------- Contact form validation (Week 12) ----------
+const form = document.getElementById("inquiry-form");
+
+if (form) {
+  const formMessage = document.getElementById("form-message");
+  const nameInput = document.getElementById("name");
+  const emailInput = document.getElementById("email");
+  const petSelect = document.getElementById("pet-type");
+  const messageInput = document.getElementById("message");
+
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  const showMessage = (text, type) => {
+    formMessage.textContent = text;
+    formMessage.className = `form-message ${type}`;
+  };
+
+  form.addEventListener("submit", (event) => {
+    const fields = [nameInput, emailInput, petSelect, messageInput];
+    fields.forEach((field) => field.classList.remove("field-error"));
+
+    const errors = [];
+
+    if (nameInput.value.trim() === "") {
+      errors.push("Please enter your full name.");
+      nameInput.classList.add("field-error");
+    }
+
+    if (emailInput.value.trim() === "") {
+      errors.push("Please enter your email address.");
+      emailInput.classList.add("field-error");
+    } else if (!emailPattern.test(emailInput.value.trim())) {
+      errors.push("Please enter a valid email address.");
+      emailInput.classList.add("field-error");
+    }
+
+    if (petSelect.value === "") {
+      errors.push("Please choose a pet type.");
+      petSelect.classList.add("field-error");
+    }
+
+    if (messageInput.value.trim() === "") {
+      errors.push("Please write a short message.");
+      messageInput.classList.add("field-error");
+    }
+
+    event.preventDefault();
+
+    if (errors.length > 0) {
+      showMessage(errors.join(" "), "error");
+      return;
+    }
+
+    // textContent keeps user input safe on the page
+    showMessage(`Thank you, ${nameInput.value.trim()}! We received your inquiry about ${petSelect.value.toLowerCase()} and will email you soon.`, "success");
+    form.reset();
+  });
+}
