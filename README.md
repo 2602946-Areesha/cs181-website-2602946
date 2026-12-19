@@ -1,8 +1,8 @@
 # PawHaven - Pet Adoption & Care Center
 
-**Name:** Areesha Shahbaz
-**Roll number:** 2602946
-**Section:** BSCS eve 1A
+- **Name:** Areesha Shahbaz
+- **Roll number:** 2602946
+- **Section:** BSCS evening 1-A
 
 ## Topic
 PawHaven is a responsive multi-page website for a pet adoption and care center.
