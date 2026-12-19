@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adoption Inquiry and Contact | PawHaven</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">PawHaven</a>
+      <button id="menu-btn" class="menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">Menu</button>
+      <nav id="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="pets.html">Pets</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-btn" class="theme-btn" type="button" aria-label="Switch dark mode">Dark mode</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-intro">
+      <h1>Adoption inquiry</h1>
+      <p class="intro-lead">Tell us which pet you would like to meet. Our team will reply within two working days.</p>
+    </section>
+
+    <section class="section contact-layout" id="inquiry">
+      <form id="inquiry-form" class="inquiry-form" novalidate>
+        <h2>Send your inquiry</h2>
+
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="pet-type">Pet you are interested in</label>
+        <select id="pet-type" name="pet-type" required>
+          <option value="">Choose a pet type</option>
+          <option value="Dogs">Dog</option>
+          <option value="Cats">Cat</option>
+          <option value="Rabbits">Rabbit</option>
+          <option value="Birds">Bird</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tell us about your home and family" required></textarea>
+
+        <button type="submit" class="btn">Send inquiry</button>
+        <p id="form-message" class="form-message" role="alert"></p>
+      </form>
+
+      <aside class="contact-info">
+        <h2>Visit us</h2>
+        <ul>
+          <li>Address: 12 Garden Road, Rawalpindi</li>
+          <li>Phone: 051-0000000</li>
+          <li>Email: hello@pawhaven.example</li>
+        </ul>
+        <h3>Opening hours</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Day</th><th scope="col">Hours</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Monday to Friday</td><td>10 AM to 6 PM</td></tr>
+              <tr><td>Saturday</td><td>10 AM to 4 PM</td></tr>
+              <tr><td>Sunday</td><td>Closed</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> PawHaven Pet Adoption &amp; Care Center. Student project by Areesha Shahbaz.</p>
+    <button id="top-btn" class="top-btn" type="button">Back to top</button>
+  </footer>
+</body>
+</html>
