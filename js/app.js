@@ -102,3 +102,47 @@ const loadPets = async () => {
   return response.json();
 };
 
+// Filter state for the pets page
+let activeCategory = "All";
+let searchText = "";
+
+const updatePetList = () => {
+  const grid = document.getElementById("pet-grid");
+  const count = document.getElementById("pet-count");
+  const message = document.getElementById("pet-message");
+  if (!grid) {
+    return;
+  }
+
+  const query = searchText.trim().toLowerCase();
+  const filtered = allPets
+    .filter((pet) => activeCategory === "All" || pet.category === activeCategory)
+    .filter((pet) => {
+      return pet.name.toLowerCase().includes(query) || pet.breed.toLowerCase().includes(query);
+    });
+
+  renderPets(filtered, grid);
+  count.textContent = `Showing ${filtered.length} of ${allPets.length} pets`;
+  message.textContent = filtered.length === 0 ? "No pets match your search. Try something else." : "";
+};
+
+const setupPetsPage = () => {
+  const searchBox = document.getElementById("search-box");
+  const buttons = document.querySelectorAll(".filter-btn");
+
+  if (searchBox) {
+    searchBox.addEventListener("input", () => {
+      searchText = searchBox.value;
+      updatePetList();
+    });
+  }
+
+  buttons.forEach((button) => {
+    button.addEventListener("click", () => {
+      activeCategory = button.dataset.category;
+      buttons.forEach((b) => b.classList.toggle("active", b === button));
+      updatePetList();
+    });
+  });
+};
+
